@@ -1,0 +1,309 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - EduPortal</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            background-color:#f8f9fa;
+        }
+
+        .contact-header{
+            background:#0d6efd;
+            color:white;
+            padding:50px 20px;
+            text-align:center;
+        }
+
+        .contact-card{
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+            border:none;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand" href="#">
+            EduPortal
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse"
+             id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="home.html">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="dashboard.html">
+                        Dashboard
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+<section class="contact-header">
+
+    <h1 class="display-5 fw-bold">
+        Contact Us
+    </h1>
+
+    <p class="lead">
+        We'd love to hear from you
+    </p>
+
+</section>
+
+<div class="container my-5">
+
+    <div class="row g-4">
+
+        <div class="col-lg-8">
+
+            <div class="card contact-card">
+
+                <div class="card-body">
+
+                    <h3 class="mb-4">
+                        Send a Message
+                    </h3>
+
+                    <div class="alert alert-info">
+                        Fill out the form below and we'll get back to you soon.
+                    </div>
+
+                    <form>
+
+                        <div class="mb-3">
+                            <label class="form-label">
+                                Name
+                            </label>
+
+                            <input type="text"
+                                   class="form-control"
+                                   required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">
+                                Email
+                            </label>
+
+                            <input type="email"
+                                   class="form-control"
+                                   required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">
+                                Subject
+                            </label>
+
+                            <input type="text"
+                                   class="form-control"
+                                   required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">
+                                Message
+                            </label>
+
+                            <textarea class="form-control"
+                                      rows="5"
+                                      required></textarea>
+                        </div>
+
+                        <button class="btn btn-primary">
+                            Send Message
+                        </button>
+
+                        <button type="button"
+                                class="btn btn-success ms-2"
+                                data-bs-toggle="modal"
+                                data-bs-target="#contactModal">
+
+                            Contact Info
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-4">
+
+            <div class="card contact-card mb-4">
+
+                <div class="card-body">
+
+                    <h5>
+                        Support Status
+                    </h5>
+
+                    <span class="badge bg-success">
+                        Online
+                    </span>
+
+                    <p class="mt-3">
+                        Our support team is available
+                        Monday - Saturday.
+                    </p>
+
+                </div>
+
+            </div>
+            <div class="accordion"
+                 id="faqAccordion">
+
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#faq1">
+
+                            How do I register?
+                        </button>
+
+                    </h2>
+
+                    <div id="faq1"
+                         class="accordion-collapse collapse show"
+                         data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Go to the Registration page
+                            and fill out the form.
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#faq2">
+
+                            How can I view attendance?
+                        </button>
+
+                    </h2>
+
+                    <div id="faq2"
+                         class="accordion-collapse collapse"
+                         data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            Attendance details are available
+                            on the Dashboard page.
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="modal fade"
+     id="contactModal"
+     tabindex="-1">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title">
+                    Contact Information
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <p>
+                    📧 support@eduportal.com
+                </p>
+
+                <p>
+                    📞 +91 9876543210
+                </p>
+
+                <p>
+                    📍 Hyderabad, India
+                </p>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+
+                    Close
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+</body>
+</html>
+
